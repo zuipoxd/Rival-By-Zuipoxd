@@ -1,1 +1,27 @@
-# Rival-By-Zuipoxd
+# Rival-By-Zuipox
+!!!THIS PROJECT IS MAINLY CODE WITH GEMINI!!!
+
+!!!ONLY DOWNLOAD THIS PROJECT FROM MY OWN PROFILE IN GITHUB NOT IN ANYOTHER WEBSITE!!!
+
+NOT FROM ANYOTHER CREATORS WORK
+
+NOT ALLOW TO COPY, BUT GIVING IDEA
+
+THIS PROJECT IS FREE FOREVER WILL NEVER ASK YOU FOR MONEY
+
+NEVER SAVE ANY INFORMATION FOR THE PROJECT
+
+DONT USE ANY REAL INFORMATION IN THIS PROJECT
+
+NO ADS
+
+I spent a lot of time for this project please leave it a star
+
+Donate if you want
+
+If you dont like the game, just leave
+
+Don not blame me please 
+
+
+ 
